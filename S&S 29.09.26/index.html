@@ -1,0 +1,542 @@
+<!DOCTYPE html>
+<html lang="ky">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0, maximum-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Самат & Сайкал — үйлөнүү тоюна чакыруу"
+    >
+
+    <title>Самат & Сайкал — 29.09.2026</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600;700&family=Manrope:wght@300;400;500;600&display=swap"
+        rel="stylesheet"
+    >
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- =========================================================
+     LOADER / ENVELOPE
+========================================================= -->
+
+<div id="envelope-screen">
+
+    <div class="envelope-background"></div>
+
+    <div class="envelope-wrapper">
+
+        <div class="envelope-shadow"></div>
+
+        <div class="envelope">
+
+            <div class="envelope-back"></div>
+
+            <div class="envelope-letter">
+                <div class="letter-content">
+                    <span>Биздин өзгөчө күнүбүзгө</span>
+                    <strong>чакырылабыз...</strong>
+                </div>
+            </div>
+
+            <div class="envelope-front"></div>
+
+            <div class="envelope-flap"></div>
+
+            <button
+                class="wax-seal"
+                id="openInvitation"
+                aria-label="Чакыруу баракчасын ачуу"
+            >
+                <span>S&S</span>
+            </button>
+
+        </div>
+
+        <div class="envelope-hint">
+            <span>Мөөрдү басып чакырууну ачыңыз</span>
+            <div class="hint-line"></div>
+        </div>
+
+    </div>
+</div>
+
+
+<!-- =========================================================
+     MAIN WEBSITE
+========================================================= -->
+
+<main id="main-content">
+
+    <!-- Decorative background -->
+    <div class="photo-layer photo-one"></div>
+    <div class="photo-layer photo-two"></div>
+    <div class="photo-layer photo-three"></div>
+
+    <div class="background-overlay"></div>
+
+    <!-- Particles -->
+    <div id="particles"></div>
+
+    <!-- Floating flowers -->
+    <div class="floating-petals"></div>
+
+    <!-- MUSIC -->
+    <audio id="weddingMusic" loop>
+        <source src="assets/music.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- Music button -->
+    <button
+        class="music-control"
+        id="musicControl"
+        aria-label="Музыканы күйгүзүү/өчүрүү"
+    >
+        <span class="music-icon">♫</span>
+    </button>
+
+
+    <!-- =====================================================
+         HERO
+    ====================================================== -->
+
+    <section class="hero section">
+
+        <div class="floral-corner floral-top-left">❧</div>
+        <div class="floral-corner floral-top-right">❧</div>
+
+        <div class="hero-inner">
+
+            <p class="eyebrow reveal">
+                СҮЙҮҮ МЕНЕН БАШТАЛГАН ЖАҢЫ ТАРЫХ
+            </p>
+
+            <h1 class="names reveal">
+                Самат
+                <span>&</span>
+                Сайкал
+            </h1>
+
+            <div class="gold-line reveal"></div>
+
+            <p class="hero-date reveal">
+                29 · 09 · 2026
+            </p>
+
+            <p class="hero-text reveal">
+                Жашообуздагы эң маанилүү күндөрдүн биринде
+                сизди жаныбыздан көргүбүз келет.
+            </p>
+
+            <div class="scroll-indicator">
+                <span>ылдый жылдырыңыз</span>
+                <div class="scroll-arrow">↓</div>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         INVITATION
+    ====================================================== -->
+
+    <section class="invitation section">
+
+        <div class="section-frame">
+
+            <span class="ornament ornament-left">❦</span>
+            <span class="ornament ornament-right">❦</span>
+
+            <p class="small-title">
+                КЫМБАТТУУ ТУУГАНДАРЫБЫЗ,
+                ДОСТОРУБУЗ ЖАНА ЖАКЫНДАРЫБЫЗ
+            </p>
+
+            <h2>
+                Сиздерди биздин
+                <em>үйлөнүү тоюбузга</em>
+                чакырабыз
+            </h2>
+
+            <p class="invitation-description">
+                Бул күн биздин жүрөгүбүздө өзгөчө орун алат.
+                Кубанычыбызды сиздер менен бөлүшүп,
+                өмүрүбүздүн жаңы барагын сиздердин
+                баталарыңыздар менен баштоону каалайбыз.
+            </p>
+
+            <div class="signature">
+                <span></span>
+                <strong>Самат & Сайкал</strong>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         DATE
+    ====================================================== -->
+
+    <section class="date-section section">
+
+        <p class="small-title">БИЗДИН ӨЗГӨЧӨ КҮНҮБҮЗ</p>
+
+        <h2>29 Сентябрь 2026</h2>
+
+        <div class="calendar">
+
+            <div class="calendar-header">
+                <button id="prevMonth" disabled>‹</button>
+                <span>СЕНТЯБРЬ 2026</span>
+                <button id="nextMonth" disabled>›</button>
+            </div>
+
+            <div class="weekdays">
+                <span>Дш</span>
+                <span>Шш</span>
+                <span>Шр</span>
+                <span>Бш</span>
+                <span>Жм</span>
+                <span>Иш</span>
+                <span>Жк</span>
+            </div>
+
+            <div class="days">
+
+                <span class="muted">31</span>
+
+                <span>1</span>
+                <span>2</span>
+                <span>3</span>
+                <span>4</span>
+                <span>5</span>
+                <span>6</span>
+                <span>7</span>
+
+                <span>8</span>
+                <span>9</span>
+                <span>10</span>
+                <span>11</span>
+                <span>12</span>
+                <span>13</span>
+                <span>14</span>
+
+                <span>15</span>
+                <span>16</span>
+                <span>17</span>
+                <span>18</span>
+                <span>19</span>
+                <span>20</span>
+                <span>21</span>
+
+                <span>22</span>
+                <span>23</span>
+                <span>24</span>
+                <span>25</span>
+                <span>26</span>
+                <span>27</span>
+                <span>28</span>
+
+                <span class="wedding-day">
+                    29
+                    <small>♥</small>
+                </span>
+
+                <span>30</span>
+
+            </div>
+
+        </div>
+
+        <p class="calendar-note">
+            Бул күндү календарыңызга белгилеп коюңуз ♡
+        </p>
+
+    </section>
+
+
+    <!-- =====================================================
+         COUNTDOWN
+    ====================================================== -->
+
+    <section class="countdown-section section">
+
+        <div class="countdown-content">
+
+            <p class="small-title">
+                КҮТҮҮГӨ АЗ КАЛДЫ
+            </p>
+
+            <h2>
+                Биздин күнгө чейин
+            </h2>
+
+            <div class="countdown">
+
+                <div class="time-box">
+                    <strong id="days">00</strong>
+                    <span>күн</span>
+                </div>
+
+                <div class="time-separator">:</div>
+
+                <div class="time-box">
+                    <strong id="hours">00</strong>
+                    <span>саат</span>
+                </div>
+
+                <div class="time-separator">:</div>
+
+                <div class="time-box">
+                    <strong id="minutes">00</strong>
+                    <span>мүнөт</span>
+                </div>
+
+                <div class="time-separator">:</div>
+
+                <div class="time-box">
+                    <strong id="seconds">00</strong>
+                    <span>секунд</span>
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- =====================================================
+         DETAILS
+    ====================================================== -->
+
+    <section class="details section">
+
+        <p class="small-title">
+            <!-- БИЗДИН КҮН -->
+        </p>
+
+        <h2>Тойдун дареги</h2>
+
+        <!-- <div class="details-grid">
+
+            <article class="detail-card">
+
+                <div class="detail-icon">⌂</div>
+
+                <span>ӨТӨ ТУРГАН ЖЕРИ</span>
+
+                <h3>Кафе «Соно»</h3>
+
+                <p>
+                    Каракол шаары<br>
+                    Боронбай Хан көчөсү, 77
+                </p>
+
+            </article>
+
+
+            <article class="detail-card">
+
+                <div class="detail-icon">♡</div>
+
+                <span>ТОЙДУ ӨТКӨРҮҮЧҮЛӨР</span>
+
+                <h3>Марат & Нуриса</h3>
+
+                <p>
+                    
+                </p>
+
+            </article>
+
+        </div> -->
+
+
+
+        <div class="detail-card">
+    <div class="detail-icon">⌖</div>
+
+    <span class="small-title">ТОЙДУН ДАРЕГИ</span>
+
+    <h3>Кафе «Соно»</h3>
+
+    <p>
+        Каракол шаары<br>
+        Боронбай Хан көчөсү, 77
+    </p>
+
+    <div class="event-time">
+        <span>⏰</span>
+        <strong>16:00</strong>
+        <small>конокторду күтүү убактысы</small>
+    </div>
+</div>
+
+        <a
+            class="map-button"
+            href="https://www.google.com/maps/search/?api=1&query=Каракол+Боронбай+Хан+77"
+            target="_blank"
+        >
+            <span>⌖</span>
+            Картадан көрүү
+        </a>
+
+    </section>
+
+
+    <!-- =====================================================
+         LOVE MESSAGE
+    ====================================================== -->
+
+    <section class="quote-section section">
+
+        <div class="quote-mark">“</div>
+
+        <blockquote>
+            Бакыт — өмүрлүк жолуңду
+            чогуу баса турган адамды табуу.
+        </blockquote>
+
+        <div class="quote-line"></div>
+
+        <span>
+            САМАТ & САЙКАЛ
+        </span>
+
+    </section>
+
+
+    <!-- =====================================================
+         RSVP
+    ====================================================== -->
+
+    <section class="rsvp section" id="rsvp">
+
+        <div class="rsvp-card">
+
+            <div class="rsvp-decoration">❦</div>
+
+            <p class="small-title">
+                СИЗДИ КҮТӨБҮЗ
+            </p>
+
+            <h2>
+                Тойго келесизби?
+            </h2>
+
+            <p class="rsvp-description">
+                Сиздин келериңизди алдын ала билүү биз үчүн
+                абдан маанилүү.
+            </p>
+
+
+            <form id="rsvpForm">
+
+                <div class="input-group">
+
+                    <label for="guestName">
+                        Атыңыз-жөнүңүз
+                    </label>
+
+                    <input
+                        type="text"
+                        id="guestName"
+                        placeholder="Мисалы: Айжан Токтогулова"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="attendance">
+
+                    <button
+                        type="button"
+                        class="attendance-btn"
+                        data-answer="Ооба, сөзсүз келем!"
+                    >
+                        <span>♡</span>
+                        Ооба, сөзсүз келем!
+                    </button>
+
+                    <button
+                        type="button"
+                        class="attendance-btn"
+                        data-answer="Тилекке каршы, келе албайм."
+                    >
+                        <span>♡</span>
+                        Тилекке каршы, келе албайм
+                    </button>
+
+                </div>
+
+                <input
+                    type="hidden"
+                    id="attendanceValue"
+                    required
+                >
+
+                <button
+                    type="submit"
+                    class="send-rsvp"
+                >
+                    Жоопту жөнөтүү
+                    <span>→</span>
+                </button>
+
+            </form>
+
+            <p class="rsvp-note">
+                Жооп WhatsApp аркылуу жөнөтүлөт
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+
+    <footer>
+
+        <div class="footer-flower">❦</div>
+
+        <h2>
+            Самат <span>&</span> Сайкал
+        </h2>
+
+        <p>
+            29 · 09 · 2026
+        </p>
+
+        <div class="footer-line"></div>
+
+        <small>
+            Биздин кубанычыбызды бөлүшкөнүңүздөр үчүн рахмат ♡
+        </small>
+
+    </footer>
+
+</main>
+
+<script src="script.js"></script>
+
+</body>
+</html>
